@@ -80,7 +80,7 @@
 
     <header class="hero" style="background: linear-gradient(135deg, var(--color-bg-main) 0%, var(--color-bg-light) 100%); overflow: hidden;">
         <div class="hero-content" style="position: relative; z-index: 2; margin-top: 2rem; text-align: center; max-width: 1400px; padding: 0 20px;">
-            <a href="#apply-form" class="badge animate-pop-in js-form-link" style="background: rgba(37,99,235,0.08); color: var(--color-accent); border: 1px solid rgba(37,99,235,0.2); font-weight: 700; padding: 0.4rem 1rem; font-size: 0.85rem; text-decoration: none;">대학별 면접 대비 워크북 접수 중</a>
+            <a href="#pricing-jeongsi" onclick="switchPricing('jeongsi')" class="badge animate-pop-in" style="background: rgba(37,99,235,0.08); color: var(--color-accent); border: 1px solid rgba(37,99,235,0.2); font-weight: 700; padding: 0.4rem 1rem; font-size: 0.85rem; text-decoration: none;">2027 정시 상담 사전예약 중</a>
             <h1 class="animate-pop-in delay-100 hero-long" style="font-size: clamp(1.2rem, 3.5vw, 3rem); line-height: 1.35; font-weight: 900; letter-spacing: -1.5px; margin-top: 1.2rem; word-break: keep-all; text-align: center;">입시를 가르쳐본 사람과, 직접 뚫고 나온 사람은 다릅니다.<br><span class="text-gradient nowrap-pc">저희는 작년에 이 입시를 통과했습니다.</span></h1>
             <p class="hero-subtitle animate-pop-in delay-200" style="font-size: 1.2rem; color: var(--color-text-muted); max-width: 900px; margin: 1.5rem auto 1.5rem; line-height: 1.7; font-weight: 500; word-break: keep-all;">
                 대치동 컨설팅의 한계를 넘다.<br>오직 우리 학교에 최적화된 <span class="highlight-anim">가장 정밀한 입시 전략</span>.
@@ -285,58 +285,53 @@
     <div class="container" style="max-width: 1100px; margin: 0 auto; text-align: center;">
         <span style="display:inline-block; color: var(--color-accent); font-size: 0.85rem; font-weight: 800; letter-spacing: 1.5px; text-transform: uppercase; margin-bottom: 0.8rem;">VALIDATED BY USERS</span>
         <h2 style="font-size: 2.2rem; font-weight: 900; color: var(--color-primary); letter-spacing: -1px; margin-bottom: 0.8rem;">숫자로 증명하는 pslab</h2>
-        <p style="color: var(--color-text-muted); font-size: 1rem; margin-bottom: 3rem;">베타 운영 결과와 누적 고객, 멘토진 구성 현황을 함께 보여드립니다.</p>
+        <p style="color: var(--color-text-muted); font-size: 1rem; margin-bottom: 3rem;">베타 운영 결과와 함께한 학생·학부모, 멘토진 구성 현황을 함께 보여드립니다.</p>
         <div class="metric-grid" style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; margin-bottom: 3rem;">
             <div><div style="font-size: 2.6rem; font-weight: 900; color: var(--color-primary); letter-spacing: -1.5px;"><span class="count-up" data-target="80">80</span><span style="font-size: 1.1rem; color: var(--color-text-muted);">%</span></div><div style="font-size: 0.85rem; color: var(--color-text-muted); font-weight: 600; margin-top: 0.4rem;">추천의향</div></div>
-            <div><div style="font-size: 2.6rem; font-weight: 900; color: var(--color-primary); letter-spacing: -1.5px;"><span style="font-size: 1.1rem; color: var(--color-text-muted);">약 </span><span class="count-up" data-target="40">40</span><span style="font-size: 1.1rem; color: var(--color-text-muted);">명</span></div><div style="font-size: 0.85rem; color: var(--color-text-muted); font-weight: 600; margin-top: 0.4rem;">누적 유료 고객</div></div>
+            <div><div style="font-size: 2.6rem; font-weight: 900; color: var(--color-primary); letter-spacing: -1.5px;"><span class="count-up" data-target="50">50</span><span style="font-size: 1.1rem; color: var(--color-text-muted);">명+</span></div><div style="font-size: 0.85rem; color: var(--color-text-muted); font-weight: 600; margin-top: 0.4rem;">믿고 맡겨 주신 학생·학부모</div></div>
             <div><div style="font-size: 2.6rem; font-weight: 900; color: var(--color-primary); letter-spacing: -1.5px;"><span class="count-up" data-target="50">50</span><span style="font-size: 1.1rem; color: var(--color-text-muted);">%</span></div><div style="font-size: 0.85rem; color: var(--color-text-muted); font-weight: 600; margin-top: 0.4rem;">대치동 대비 낮은 가격</div></div>
             <div><div style="font-size: 2.6rem; font-weight: 900; color: var(--color-primary); letter-spacing: -1.5px;"><span class="count-up" data-target="28">28</span><span style="font-size: 1.1rem; color: var(--color-text-muted);">+</span></div><div style="font-size: 0.85rem; color: var(--color-text-muted); font-weight: 600; margin-top: 0.4rem;">명문대 멘토진</div></div>
         </div>
-        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1.2rem; margin-top: 2rem;">
-            <div style="background: white; border: 1px solid #e2e8f0; border-radius: 12px; padding: 1.5rem; text-align: left; box-shadow: 0 4px 6px rgba(0,0,0,0.02); display: flex; flex-direction: column; justify-content: space-between;">
-                <div>
-                    <div style="font-size: 0.8rem; color: var(--color-text-muted); font-weight: 600; margin-bottom: 0.5rem;">과학기술정보통신부</div>
-                    <div style="font-size: 1.1rem; color: var(--color-primary); font-weight: 800; line-height: 1.4; word-break: keep-all;">1차관 청년창업 간담회</div>
-                </div>
-                <div style="margin-top: 1.5rem;">
-                    <span style="display: inline-block; background: rgba(37,99,235,0.08); color: var(--color-accent); font-size: 0.8rem; font-weight: 700; padding: 5px 12px; border-radius: 6px;">대표 고대현 최연소 초청</span>
-                </div>
+        <style>
+            .cred-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.2rem; margin-top: 2.5rem; text-align: left; }
+            .cred-card { background: #fff; border: 1px solid #e2e8f0; border-radius: 16px; padding: 1.6rem 1.4rem; box-shadow: 0 4px 6px rgba(0,0,0,0.02); display: flex; flex-direction: column; }
+            .cred-org { font-size: 0.8rem; color: var(--color-text-muted); font-weight: 600; margin-bottom: 0.5rem; word-break: keep-all; }
+            .cred-title { font-size: 1.1rem; color: var(--color-primary); font-weight: 800; line-height: 1.4; word-break: keep-all; }
+            .cred-result { margin-top: auto; padding-top: 1.4rem; }
+            .cred-result strong { display: block; color: var(--color-accent); font-size: 0.95rem; font-weight: 800; word-break: keep-all; }
+            .cred-result span { display: block; color: var(--color-text-muted); font-size: 0.8rem; font-weight: 600; margin-top: 4px; word-break: keep-all; }
+            @media (max-width: 960px) { .cred-grid { grid-template-columns: repeat(2, 1fr); } }
+            @media (max-width: 480px) { .cred-grid { grid-template-columns: 1fr; } .cred-card { padding: 1.3rem 1.2rem; } .cred-result { padding-top: 1rem; } }
+        </style>
+        <div class="cred-grid">
+            <div class="cred-card">
+                <div class="cred-org">과학기술정보통신부</div>
+                <div class="cred-title">1차관 청년창업 간담회</div>
+                <div class="cred-result"><strong>대표 고대현 최연소 초청</strong><span>초청 9팀 중 유일한 교육 스타트업</span></div>
             </div>
-            <div style="background: white; border: 1px solid #e2e8f0; border-radius: 12px; padding: 1.5rem; text-align: left; box-shadow: 0 4px 6px rgba(0,0,0,0.02); display: flex; flex-direction: column; justify-content: space-between;">
-                <div>
-                    <div style="font-size: 0.8rem; color: var(--color-text-muted); font-weight: 600; margin-bottom: 0.5rem;">중소벤처기업부 · 프라이머</div>
-                    <div style="font-size: 1.1rem; color: var(--color-primary); font-weight: 800; line-height: 1.4; word-break: keep-all;">모두의 창업 1차</div>
-                </div>
-                <div style="margin-top: 1.5rem;">
-                    <span style="display: inline-block; background: rgba(37,99,235,0.08); color: var(--color-accent); font-size: 0.8rem; font-weight: 700; padding: 5px 12px; border-radius: 6px;">선발</span>
-                </div>
+            <div class="cred-card">
+                <div class="cred-org">중소벤처기업부</div>
+                <div class="cred-title">모두의 창업</div>
+                <div class="cred-result"><strong>1차 선발 · 2차 1라운드 선정</strong><span>경쟁률 22:1 · 20:1</span></div>
             </div>
-            <div style="background: white; border: 1px solid #e2e8f0; border-radius: 12px; padding: 1.5rem; text-align: left; box-shadow: 0 4px 6px rgba(0,0,0,0.02); display: flex; flex-direction: column; justify-content: space-between;">
-                <div>
-                    <div style="font-size: 0.8rem; color: var(--color-text-muted); font-weight: 600; margin-bottom: 0.5rem;">중소벤처기업부 · 더인벤션랩</div>
-                    <div style="font-size: 1.1rem; color: var(--color-primary); font-weight: 800; line-height: 1.4; word-break: keep-all;">모두의 창업 2차</div>
-                </div>
-                <div style="margin-top: 1.5rem;">
-                    <span style="display: inline-block; background: rgba(37,99,235,0.08); color: var(--color-accent); font-size: 0.8rem; font-weight: 700; padding: 5px 12px; border-radius: 6px;">1라운드 선정</span>
-                </div>
+            <div class="cred-card">
+                <div class="cred-org">경희대학교</div>
+                <div class="cred-title">KHU Valley Start-up</div>
+                <div class="cred-result"><strong>3위</strong><span>경희대 창업경진대회</span></div>
             </div>
-            <div style="background: white; border: 1px solid #e2e8f0; border-radius: 12px; padding: 1.5rem; text-align: left; box-shadow: 0 4px 6px rgba(0,0,0,0.02); display: flex; flex-direction: column; justify-content: space-between;">
-                <div>
-                    <div style="font-size: 0.8rem; color: var(--color-text-muted); font-weight: 600; margin-bottom: 0.5rem;">경희대 창업경진대회</div>
-                    <div style="font-size: 1.1rem; color: var(--color-primary); font-weight: 800; line-height: 1.4; word-break: keep-all;">KHU Valley Start-up</div>
-                </div>
-                <div style="margin-top: 1.5rem;">
-                    <span style="display: inline-block; background: rgba(37,99,235,0.08); color: var(--color-accent); font-size: 0.8rem; font-weight: 700; padding: 5px 12px; border-radius: 6px;">3위</span>
-                </div>
+            <div class="cred-card">
+                <div class="cred-org">한양대학교</div>
+                <div class="cred-title">벤처창업경진대회</div>
+                <div class="cred-result"><strong>본선 진출</strong></div>
             </div>
         </div>
         <div style="margin-top: 2.5rem; background: var(--color-primary); color: white; border-radius: 16px; padding: 2rem 1.5rem; text-align: center;">
             <div style="font-size: 0.85rem; font-weight: 700; opacity: 0.75; letter-spacing: 0.5px; margin-bottom: 0.6rem;">회원 340만 수험생 커뮤니티 수만휘</div>
             <div style="font-size: 1.5rem; font-weight: 900; letter-spacing: -0.5px; word-break: keep-all; line-height: 1.4;">주간 인기 멤버 1위, 4주 연속</div>
             <div class="metric-grid" style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-top: 1.5rem;">
-                <div><div style="font-size: 1.8rem; font-weight: 900;">1,000<span style="font-size: 0.95rem; opacity: 0.75;">+</span></div><div style="font-size: 0.8rem; opacity: 0.75; font-weight: 600; margin-top: 0.3rem;">구독자</div></div>
-                <div><div style="font-size: 1.8rem; font-weight: 900;">40<span style="font-size: 0.95rem; opacity: 0.75;">편</span></div><div style="font-size: 0.8rem; opacity: 0.75; font-weight: 600; margin-top: 0.3rem;">입시 칼럼</div></div>
-                <div><div style="font-size: 1.8rem; font-weight: 900;">200,000<span style="font-size: 0.95rem; opacity: 0.75;">+</span></div><div style="font-size: 0.8rem; opacity: 0.75; font-weight: 600; margin-top: 0.3rem;">누적 조회</div></div>
+                <div><div style="font-size: 1.8rem; font-weight: 900;">1,100<span style="font-size: 0.95rem; opacity: 0.75;">+</span></div><div style="font-size: 0.8rem; opacity: 0.75; font-weight: 600; margin-top: 0.3rem;">구독자</div></div>
+                <div><div style="font-size: 1.8rem; font-weight: 900;">60<span style="font-size: 0.95rem; opacity: 0.75;">+</span></div><div style="font-size: 0.8rem; opacity: 0.75; font-weight: 600; margin-top: 0.3rem;">입시 칼럼</div></div>
+                <div><div style="font-size: 1.8rem; font-weight: 900;">250,000<span style="font-size: 0.95rem; opacity: 0.75;">+</span></div><div style="font-size: 0.8rem; opacity: 0.75; font-weight: 600; margin-top: 0.3rem;">누적 조회</div></div>
             </div>
             <div style="font-size: 0.8rem; opacity: 0.7; margin-top: 1.2rem; word-break: keep-all;">광고 없이, 칼럼을 읽고 찾아온 학생과 학부모님이 첫 고객이 되었습니다.</div>
         </div>
@@ -612,8 +607,12 @@
             <!-- Beta Review Section -->
     <section class="section reveal" style="padding: 3rem 5% 4rem; background-color: var(--color-bg-main);">
         <div class="container section-header reveal">
-            <h2 style="font-size: 2.2rem; color: var(--color-primary);">2027 원서 상담 후기</h2>
+            <h2 style="font-size: 2.2rem; color: var(--color-primary);">고객 후기</h2>
             <p class="subtitle">과장 없이, 실제로 서비스를 경험한 분들의 이야기입니다.</p>
+            <div class="review-tabs" role="tablist">
+                <button type="button" class="review-tab active" data-review="consult" role="tab" aria-selected="true">2027 원서 상담 후기</button>
+                <button type="button" class="review-tab" data-review="workbook" role="tab" aria-selected="false">2027 면접 대비 워크북 후기</button>
+            </div>
             <div style="display: flex; justify-content: center; align-items: center; gap: 2.5rem; flex-wrap: wrap; margin-top: 2rem; padding: 1.2rem 0; border-top: 1px solid #f1f5f9; border-bottom: 1px solid #f1f5f9;">
                 <div style="text-align: center;">
                     <div style="font-size: 1.6rem; font-weight: 900; color: #0f172a; letter-spacing: -1px;">4.6<span style="font-size: 1rem; font-weight: 500; color: #94a3b8;"> / 5.0</span></div>
@@ -627,6 +626,10 @@
             </div>
         </div>
         <style>
+        .review-tabs { display: inline-flex; gap: 4px; margin-top: 1.5rem; padding: 4px; background: #eef2f7; border-radius: 999px; flex-wrap: wrap; justify-content: center; }
+        .review-tab { border: 0; background: transparent; padding: 0.6rem 1.2rem; border-radius: 999px; font-size: 0.9rem; font-weight: 700; color: #64748b; cursor: pointer; font-family: inherit; }
+        .review-tab.active { background: #fff; color: var(--color-primary); box-shadow: 0 2px 8px rgba(15,23,42,0.08); }
+        .review-panel[hidden] { display: none !important; }
         .review-marquee-container {
             position: relative;
             width: 100vw;
@@ -674,7 +677,7 @@
         }
         </style>
         
-        <div class="review-marquee-container reveal delay-1">
+        <div class="review-marquee-container review-panel reveal delay-1" data-panel="consult">
             <div class="review-marquee-track">
                 <div class="review-marquee-card">
                     <div style="color: #f59e0b; font-size: 1rem; margin-bottom: 0.8rem; letter-spacing: 2px;">★★★★★</div>
@@ -749,6 +752,79 @@
                 </div>
             </div>
         </div>
+        <div class="review-marquee-container review-panel" data-panel="workbook" hidden>
+            <div class="review-marquee-track">
+                <div class="review-marquee-card">
+                    <p style="font-size: 0.95rem; color: #334155; line-height: 1.75; margin-bottom: 1.2rem;">"어떻게 이렇게 꼼꼼하게 준비해주실 수 있는지 감탄만 나오네요"</p>
+                    <div style="font-size: 0.82rem; color: #94a3b8; font-weight: 600;">고3 학부모님</div>
+                </div>
+                <div class="review-marquee-card">
+                    <p style="font-size: 0.95rem; color: #334155; line-height: 1.75; margin-bottom: 1.2rem;">"너무 만족스러워서 애들 아빠도 놀랐어요"</p>
+                    <div style="font-size: 0.82rem; color: #94a3b8; font-weight: 600;">고3 학부모님</div>
+                </div>
+                <div class="review-marquee-card">
+                    <p style="font-size: 0.95rem; color: #334155; line-height: 1.75; margin-bottom: 1.2rem;">"꼼꼼하게 진행해주신 것 같아 정말 감사하네요! 워크북과 함께 면접 준비 열심히 해보겠습니다"</p>
+                    <div style="font-size: 0.82rem; color: #94a3b8; font-weight: 600;">고3 학생</div>
+                </div>
+                <div class="review-marquee-card">
+                    <p style="font-size: 0.95rem; color: #334155; line-height: 1.75; margin-bottom: 1.2rem;">"와~ 정말 디테일하게 준비해주셨네요."</p>
+                    <div style="font-size: 0.82rem; color: #94a3b8; font-weight: 600;">고3 학부모님</div>
+                </div>
+                <div class="review-marquee-card">
+                    <p style="font-size: 0.95rem; color: #334155; line-height: 1.75; margin-bottom: 1.2rem;">"바쁘실텐데 빠르게 첨삭해주셔서 감사합니다!"</p>
+                    <div style="font-size: 0.82rem; color: #94a3b8; font-weight: 600;">고3 학생</div>
+                </div>
+                <div class="review-marquee-card">
+                    <p style="font-size: 0.95rem; color: #334155; line-height: 1.75; margin-bottom: 1.2rem;">"늘 답변도 잘해주셔서 감사하고"</p>
+                    <div style="font-size: 0.82rem; color: #94a3b8; font-weight: 600;">고3 학부모님</div>
+                </div>
+                <div class="review-marquee-card">
+                    <p style="font-size: 0.95rem; color: #334155; line-height: 1.75; margin-bottom: 1.2rem;">"덕분에 면접 잘 마무리 했습니다!!"</p>
+                    <div style="font-size: 0.82rem; color: #94a3b8; font-weight: 600;">고3 학생</div>
+                </div>
+                <!-- Duplicate Group 2 -->
+                <div class="review-marquee-card">
+                    <p style="font-size: 0.95rem; color: #334155; line-height: 1.75; margin-bottom: 1.2rem;">"어떻게 이렇게 꼼꼼하게 준비해주실 수 있는지 감탄만 나오네요"</p>
+                    <div style="font-size: 0.82rem; color: #94a3b8; font-weight: 600;">고3 학부모님</div>
+                </div>
+                <div class="review-marquee-card">
+                    <p style="font-size: 0.95rem; color: #334155; line-height: 1.75; margin-bottom: 1.2rem;">"너무 만족스러워서 애들 아빠도 놀랐어요"</p>
+                    <div style="font-size: 0.82rem; color: #94a3b8; font-weight: 600;">고3 학부모님</div>
+                </div>
+                <div class="review-marquee-card">
+                    <p style="font-size: 0.95rem; color: #334155; line-height: 1.75; margin-bottom: 1.2rem;">"꼼꼼하게 진행해주신 것 같아 정말 감사하네요! 워크북과 함께 면접 준비 열심히 해보겠습니다"</p>
+                    <div style="font-size: 0.82rem; color: #94a3b8; font-weight: 600;">고3 학생</div>
+                </div>
+                <div class="review-marquee-card">
+                    <p style="font-size: 0.95rem; color: #334155; line-height: 1.75; margin-bottom: 1.2rem;">"와~ 정말 디테일하게 준비해주셨네요."</p>
+                    <div style="font-size: 0.82rem; color: #94a3b8; font-weight: 600;">고3 학부모님</div>
+                </div>
+                <div class="review-marquee-card">
+                    <p style="font-size: 0.95rem; color: #334155; line-height: 1.75; margin-bottom: 1.2rem;">"바쁘실텐데 빠르게 첨삭해주셔서 감사합니다!"</p>
+                    <div style="font-size: 0.82rem; color: #94a3b8; font-weight: 600;">고3 학생</div>
+                </div>
+                <div class="review-marquee-card">
+                    <p style="font-size: 0.95rem; color: #334155; line-height: 1.75; margin-bottom: 1.2rem;">"늘 답변도 잘해주셔서 감사하고"</p>
+                    <div style="font-size: 0.82rem; color: #94a3b8; font-weight: 600;">고3 학부모님</div>
+                </div>
+                <div class="review-marquee-card">
+                    <p style="font-size: 0.95rem; color: #334155; line-height: 1.75; margin-bottom: 1.2rem;">"덕분에 면접 잘 마무리 했습니다!!"</p>
+                    <div style="font-size: 0.82rem; color: #94a3b8; font-weight: 600;">고3 학생</div>
+                </div>
+            </div>
+        </div>
+        <script>
+        (function () {
+            var tabs = document.querySelectorAll('.review-tab');
+            var panels = document.querySelectorAll('.review-panel');
+            tabs.forEach(function (t) {
+                t.addEventListener('click', function () {
+                    tabs.forEach(function (x) { var on = x === t; x.classList.toggle('active', on); x.setAttribute('aria-selected', on ? 'true' : 'false'); });
+                    panels.forEach(function (p) { p.hidden = p.getAttribute('data-panel') !== t.getAttribute('data-review'); });
+                });
+            });
+        })();
+        </script>
         <div class="container reveal" style="text-align: center; margin-top: 2rem; font-size: 0.82rem; color: #94a3b8;">
             * 모든 후기는 고객님의 동의 하에 게재되었습니다.
         </div>
@@ -813,17 +889,23 @@
     </div>
     
     <div id="pricing-interview">
-        <div class="container reveal delay-1" style="max-width: 760px; margin: 0 auto 2rem;">
-            <div id="workbook" class="pc-card pc-dark" style="background: linear-gradient(135deg, #0f172a 0%, #1e2d4a 60%, #0f172a 100%); border: 1px solid rgba(37,99,235,0.35); position: relative; overflow: hidden; box-shadow: 0 8px 28px rgba(37,99,235,0.12);">
+        <div id="workbook" class="container reveal delay-1 wb-grid">
+            <style>
+            .wb-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 350px)); justify-content: center; gap: 1.8rem; max-width: 1100px; margin: 0 auto 2rem; align-items: stretch; }
+            .wb-grid .pc-name { font-size: 1.4rem; }
+            @media (max-width: 820px) { .wb-grid { grid-template-columns: minmax(0, 420px); } }
+            </style>
+            <div class="pc-card pc-dark" style="background: linear-gradient(135deg, #0f172a 0%, #1e2d4a 60%, #0f172a 100%); border: 1px solid rgba(37,99,235,0.35); position: relative; overflow: hidden; box-shadow: 0 8px 28px rgba(37,99,235,0.12);">
                 <div style="position:absolute;top:-30px;right:-30px;width:180px;height:180px;border-radius:50%;background:rgba(37,99,235,0.06);pointer-events:none;"></div>
                 <div style="display:flex;align-items:center;gap:10px;margin-bottom:0.5rem; position:relative; z-index:2;">
                     <div class="pc-tier" style="background:rgba(37,99,235,0.25);color:#93c5fd;font-size:0.68rem;font-weight:800;padding:4px 12px;border-radius:20px;letter-spacing:1.2px;border:1px solid rgba(37,99,235,0.3);white-space:nowrap;">고3 면접</div>
                 </div>
                 <div class="pc-name" style="color:#ffffff; position:relative; z-index:2;">대학별 면접 대비 워크북</div>
+                <div style="position:relative; z-index:2; color:#93c5fd; font-size:0.92rem; font-weight:800; line-height:1.5; margin-bottom:0.4rem; word-break:keep-all;">경희대 · 중앙대 · 건국대 · 단국대 · 부산대 · 가톨릭대 맞춤</div>
                 <p class="pc-sub" style="color:#94a3b8; position:relative; z-index:2; word-break:keep-all;">지원한 대학 한 곳, 그 전형 하나만 보고 만든 면접 준비 책이에요.</p>
                 <div class="pc-divider" style="background:rgba(255,255,255,0.1); position:relative; z-index:2;"></div>
                 <div style="position:relative; z-index:2;">
-                    <span class="pc-price" style="color:#ffffff; font-size: 1.4rem;">첫 대학 149,000원</span>
+                    <span class="pc-price" style="color:#ffffff; font-size: 1.4rem;">첫 대학 179,000원</span>
                     <div style="color:#e2e8f0; font-size:0.9rem; font-weight:600; margin-top:4px; margin-bottom: 2px;">추가 대학 1곳당 109,000원</div>
                 </div>
                 <div class="pc-kw" style="color:#60a5fa; position:relative; z-index:2;">이렇게 구성돼 있어요</div>
@@ -852,7 +934,51 @@
                 </details>
                 <style>.wb-sample summary::-webkit-details-marker{display:none}.wb-sample[open] .wb-caret{transform:rotate(180deg)}</style>
                 <div class="pc-footer" style="position:relative; z-index:2;">
-                    <div class="pc-delivery" style="border-top: 1px solid rgba(255,255,255,0.1); padding-top: 1rem; color:#94a3b8;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg> 신청 후 최대 3일 안에 받아요. 신청할 때 지원 대학, 전형, 면접일을 알려 주세요.</div>
+                    <div class="pc-delivery" style="border-top: 1px solid rgba(255,255,255,0.1); padding-top: 1rem; color:#94a3b8;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg> 필요한 정보를 모두 받은 날부터 최대 3일 안에 받아요. 결제 전에 학과, 전형, 면접일을 함께 확인해요.</div>
+                    <a href="#apply-form" class="pc-btn js-form-link" style="background:linear-gradient(135deg,#2563eb,#1d4ed8);color:#fff;box-shadow:0 8px 20px rgba(29,78,216,0.3);">연락처 남기고 신청하기</a>
+                    <a href="https://open.kakao.com/o/s3o4ypNi" target="_blank" rel="noopener" style="display:block; text-align:center; margin-top:0.8rem; color:#93c5fd; font-size:0.85rem; font-weight:600; text-decoration:underline; text-underline-offset:3px;">카카오톡으로 문의하기</a>
+                </div>
+            </div>
+            <div class="pc-card pc-dark" style="background: linear-gradient(135deg, #0f172a 0%, #1e2d4a 60%, #0f172a 100%); border: 1px solid rgba(37,99,235,0.35); position: relative; overflow: hidden; box-shadow: 0 8px 28px rgba(37,99,235,0.12);">
+                <div style="position:absolute;top:-30px;right:-30px;width:180px;height:180px;border-radius:50%;background:rgba(37,99,235,0.06);pointer-events:none;"></div>
+                <div style="display:flex;align-items:center;gap:10px;margin-bottom:0.5rem; position:relative; z-index:2;">
+                    <div class="pc-tier" style="background:rgba(37,99,235,0.25);color:#93c5fd;font-size:0.68rem;font-weight:800;padding:4px 12px;border-radius:20px;letter-spacing:1.2px;border:1px solid rgba(37,99,235,0.3);white-space:nowrap;">고3 면접</div>
+                </div>
+                <div class="pc-name" style="color:#ffffff; position:relative; z-index:2;">대학별 면접 대비 워크북</div>
+                <div style="position:relative; z-index:2; color:#93c5fd; font-size:0.92rem; font-weight:800; line-height:1.5; margin-bottom:0.4rem; word-break:keep-all;">동국대 · 한림대 맞춤</div>
+                <p class="pc-sub" style="color:#94a3b8; position:relative; z-index:2; word-break:keep-all;">지원한 대학 한 곳, 그 전형 하나만 보고 만든 면접 준비 책이에요.</p>
+                <div class="pc-divider" style="background:rgba(255,255,255,0.1); position:relative; z-index:2;"></div>
+                <div style="position:relative; z-index:2;">
+                    <span class="pc-price" style="color:#ffffff; font-size: 1.4rem;">첫 대학 179,000원</span>
+                    <div style="color:#e2e8f0; font-size:0.9rem; font-weight:600; margin-top:4px; margin-bottom: 2px;">추가 대학 1곳당 109,000원</div>
+                </div>
+                <div class="pc-kw" style="color:#60a5fa; position:relative; z-index:2;">이렇게 구성돼 있어요</div>
+                <ul class="pc-features" style="position:relative; z-index:2;">
+                    <li class="pc-feature" style="color:#cbd5e1; word-break:keep-all;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#60a5fa" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="pc-check"><polyline points="20 6 9 17 4 12"></polyline></svg><div><strong style="color:#fff;">시작하기</strong> 한 장 요약, 반드시 준비할 질문 8개, 꼭 정의해 둘 개념, 가장 조심할 질문, 면접일까지 남은 기간에 맞춘 진도표</div></li>
+                    <li class="pc-feature" style="color:#cbd5e1; word-break:keep-all;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#60a5fa" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="pc-check"><polyline points="20 6 9 17 4 12"></polyline></svg><div><strong style="color:#fff;">1부 대학과 개념</strong> 이 대학 알기, 내 기록 읽기, 개념 정의표</div></li>
+                    <li class="pc-feature" style="color:#cbd5e1; word-break:keep-all;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#60a5fa" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="pc-check"><polyline points="20 6 9 17 4 12"></polyline></svg><div><strong style="color:#fff;">2부 예상 문제</strong> 기억 진단, 답변 만들기, 실전 카드 8, 예상 질문 30, 되물릴 지점</div></li>
+                    <li class="pc-feature" style="color:#cbd5e1; word-break:keep-all;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#60a5fa" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="pc-check"><polyline points="20 6 9 17 4 12"></polyline></svg><div><strong style="color:#fff;">3부 해설</strong> 내 답을 먼저 만든 뒤에 펼쳐 보는 해설</div></li>
+                    <li class="pc-feature" style="color:#cbd5e1; word-break:keep-all;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#60a5fa" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="pc-check"><polyline points="20 6 9 17 4 12"></polyline></svg><div><strong style="color:#fff;">실전</strong> 당일 흐름과 대기실, 10분 배분과 모르는 질문, 마지막 발언과 전날 점검표, 모의면접</div></li>
+                    <li class="pc-feature" style="color:#cbd5e1; word-break:keep-all;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#60a5fa" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="pc-check"><polyline points="20 6 9 17 4 12"></polyline></svg><div><strong style="color:#fff;">부록</strong> 근거와 출처</div></li>
+                    <li class="pc-feature" style="color:#cbd5e1; word-break:keep-all;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#60a5fa" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="pc-check"><polyline points="20 6 9 17 4 12"></polyline></svg><div><strong style="color:#fff;">공통 별책 기본 태도</strong> 반드시 지킬 것, 준비해 두면 좋은 것, 믿지 않아도 되는 것</div></li>
+                </ul>
+                <div style="position:relative; z-index:2; color:#cbd5e1; font-size:0.92rem; line-height:1.7; word-break:keep-all; margin-top: 0.5rem;">
+                    <p style="margin:0 0 0.4rem;">모범 답안을 외우게 하지 않아요. 해설은 내 답을 먼저 만든 뒤에 보도록 책 뒤쪽에 모아 두었어요.</p>
+                    <p style="margin:0 0 0.4rem;">내용마다 근거가 있어요. 모집요강과 가이드북 몇 쪽에서 왔는지 부록에 적어 두었어요.</p>
+                    <p style="margin:0;">면접 날짜에 맞춘 진도표가 들어 있어서 수능 공부와 함께 해도 무리가 없어요.</p>
+                </div>
+                <details class="wb-sample" style="position:relative; z-index:2; margin-top: 1rem;">
+                    <summary style="cursor:pointer; list-style:none; display:inline-flex; align-items:center; gap:6px; color:#93c5fd; font-size:0.9rem; font-weight:700; padding:0.5rem 0.9rem; border:1px solid rgba(147,197,253,0.35); border-radius:8px;">샘플 보기 <span class="wb-caret" style="display:inline-block; transition:transform .2s;">▾</span></summary>
+                    <div style="color:#94a3b8; font-size:0.8rem; font-weight:600; margin:0.8rem 0 0.5rem;">실제 워크북 일부 (학생 정보 삭제, 일부 흐림 처리)</div>
+                    <div style="display:grid; grid-template-columns: repeat(3, 1fr); gap: 0.5rem;">
+                        <a href="assets/workbook_sample_cover.webp" target="_blank" style="display:block; border-radius:6px; overflow:hidden; background:#fff;"><img src="assets/workbook_sample_cover.webp" alt="워크북 표지 예시" loading="lazy" style="display:block; width:100%; height:auto;"></a>
+                        <a href="assets/workbook_sample_day.webp" target="_blank" style="display:block; border-radius:6px; overflow:hidden; background:#fff;"><img src="assets/workbook_sample_day.webp" alt="면접 당일 흐름 쪽 예시" loading="lazy" style="display:block; width:100%; height:auto;"></a>
+                        <a href="assets/workbook_sample_source.webp" target="_blank" style="display:block; border-radius:6px; overflow:hidden; background:#fff;"><img src="assets/workbook_sample_source.webp" alt="근거와 출처 부록 예시" loading="lazy" style="display:block; width:100%; height:auto;"></a>
+                    </div>
+                </details>
+                <style>.wb-sample summary::-webkit-details-marker{display:none}.wb-sample[open] .wb-caret{transform:rotate(180deg)}</style>
+                <div class="pc-footer" style="position:relative; z-index:2;">
+                    <div class="pc-delivery" style="border-top: 1px solid rgba(255,255,255,0.1); padding-top: 1rem; color:#94a3b8;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg> 필요한 정보를 모두 받은 날부터 최대 3일 안에 받아요. 결제 전에 학과, 전형, 면접일을 함께 확인해요.</div>
                     <a href="#apply-form" class="pc-btn js-form-link" style="background:linear-gradient(135deg,#2563eb,#1d4ed8);color:#fff;box-shadow:0 8px 20px rgba(29,78,216,0.3);">연락처 남기고 신청하기</a>
                     <a href="https://open.kakao.com/o/s3o4ypNi" target="_blank" rel="noopener" style="display:block; text-align:center; margin-top:0.8rem; color:#93c5fd; font-size:0.85rem; font-weight:600; text-decoration:underline; text-underline-offset:3px;">카카오톡으로 문의하기</a>
                 </div>
@@ -1021,10 +1147,14 @@
     </div>
 
     <div id="pricing-jeongsi" style="display: none;">
-        <div style="text-align:center; padding: 5rem 2rem; background: #f8fafc; border: 1px dashed #cbd5e1; border-radius: 24px; max-width: 900px; margin: 0 auto; margin-bottom: 2rem;">
-            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="margin-bottom: 1rem;"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
-            <div style="font-size: 1.5rem; font-weight: 800; color: #334155; margin-bottom: 0.5rem;">오픈 준비중</div>
-            <p style="color: #64748b; font-size: 0.95rem;">가장 완벽한 리포트를 제공하기 위해 준비 중입니다.<br>조금만 기다려 주세요.</p>
+        <div style="padding: 3rem 2rem; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 24px; max-width: 900px; margin: 0 auto 2rem; text-align: center;">
+            <span style="display:inline-block; background: rgba(37,99,235,0.08); color: var(--color-accent); border: 1px solid rgba(37,99,235,0.2); font-size: 0.8rem; font-weight: 800; padding: 4px 12px; border-radius: 20px; margin-bottom: 1rem;">사전예약 접수 중</span>
+            <div style="font-size: 1.6rem; font-weight: 900; color: var(--color-primary); margin-bottom: 0.6rem; word-break: keep-all;">2027 정시 상담 사전예약</div>
+            <p style="color: #475569; font-size: 1rem; line-height: 1.7; margin: 0 auto 1.6rem; max-width: 620px; word-break: keep-all;">수능 성적이 나오기 전에 먼저 자리를 잡아 두세요. 연락처와 희망 계열만 남겨 주시면, 성적 발표 뒤 남겨 주신 순서대로 먼저 연락드려요. 남긴다고 결제가 되지는 않아요.</p>
+            <div style="background: #ffffff; border-radius: 12px; overflow: hidden; border: 1px solid #e2e8f0; text-align: left;">
+                <iframe id="jeongsi-form-frame" src="https://docs.google.com/forms/d/e/1FAIpQLScRx_W1sweAzXcqaj2lrx0jcbXEOVGQfl2l7k-JYGWzt5jtTw/viewform?embedded=true" width="100%" height="900" frameborder="0" loading="lazy" title="정시 상담 사전예약 폼" style="display: block; border: 0;"></iframe>
+            </div>
+            <p style="color: var(--color-text-muted); font-size: 0.85rem; margin-top: 1rem; word-break: keep-all;">바로 묻고 싶으면 <a href="https://open.kakao.com/o/s3o4ypNi" target="_blank" rel="noopener" style="color: var(--color-accent); font-weight: 700;">카카오톡 오픈채팅</a>으로 문의해 주세요.</p>
         </div>
         <div style="display:none;">
             <div class="container pc-grid reveal delay-1" style="max-width: 800px; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); margin: 0 auto;">
