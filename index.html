@@ -80,7 +80,7 @@
 
     <header class="hero" style="background: linear-gradient(135deg, var(--color-bg-main) 0%, var(--color-bg-light) 100%); overflow: hidden;">
         <div class="hero-content" style="position: relative; z-index: 2; margin-top: 2rem; text-align: center; max-width: 1400px; padding: 0 20px;">
-            <a href="#pricing-jeongsi" onclick="switchPricing('jeongsi')" class="badge animate-pop-in" style="background: rgba(37,99,235,0.08); color: var(--color-accent); border: 1px solid rgba(37,99,235,0.2); font-weight: 700; padding: 0.4rem 1rem; font-size: 0.85rem; text-decoration: none;">2027 정시 상담 사전예약 중</a>
+            <a href="#apply-form" class="badge animate-pop-in" style="background: rgba(37,99,235,0.08); color: var(--color-accent); border: 1px solid rgba(37,99,235,0.2); font-weight: 700; padding: 0.4rem 1rem; font-size: 0.85rem; text-decoration: none;">2027 정시 상담 사전예약 중</a>
             <h1 class="animate-pop-in delay-100 hero-long" style="font-size: clamp(1.2rem, 3.5vw, 3rem); line-height: 1.35; font-weight: 900; letter-spacing: -1.5px; margin-top: 1.2rem; word-break: keep-all; text-align: center;">입시를 가르쳐본 사람과, 직접 뚫고 나온 사람은 다릅니다.<br><span class="text-gradient nowrap-pc">저희는 작년에 이 입시를 통과했습니다.</span></h1>
             <p class="hero-subtitle animate-pop-in delay-200" style="font-size: 1.2rem; color: var(--color-text-muted); max-width: 900px; margin: 1.5rem auto 1.5rem; line-height: 1.7; font-weight: 500; word-break: keep-all;">
                 대치동 컨설팅의 한계를 넘다.<br>오직 우리 학교에 최적화된 <span class="highlight-anim">가장 정밀한 입시 전략</span>.
@@ -95,7 +95,7 @@
                 </a>
 
                 <a href="#apply-form" class="js-form-link" style="background: white; color: var(--color-accent); border: 2.5px solid var(--color-accent); border-radius: 9999px; padding: 0.9rem 2rem; text-decoration: none; font-size: 1.1rem; font-weight: 800; display: inline-flex; align-items: center; justify-content: center; transition: all 0.2s;">
-                    연락처 남기고 연락받기
+                    정시 상담 사전예약하기
                 </a>
                 
                 <a href="#announcement" class="scroll-indicator" style="display: inline-flex; flex-direction: column; align-items: center; justify-content: center; color: var(--color-text-muted); text-decoration: none; border: none; width: auto; height: auto;">
@@ -112,12 +112,14 @@
 
     <hr style="border: 0; border-top: 1px solid #e2e8f0; margin: 0;">
 
+<!-- 261213: 워크북 신청 폼 → 정시 사전예약 폼으로 교체. 워크북 폼 URL: https://docs.google.com/forms/d/e/1FAIpQLSft28wdr9jv6tLcLz66SculZpBOHjdmdcVTphSN2KIm3YHpJA/viewform -->
 <section id="apply-form" class="section" style="padding: 3rem 5% 4rem; background: var(--color-bg-light);">
     <div class="container" style="max-width: 640px; margin: 0 auto; padding: 0; text-align: center;">
-        <h2 style="font-size: clamp(1.5rem, 4vw, 2.2rem); font-weight: 900; color: var(--color-primary); letter-spacing: -1px; margin-bottom: 0.8rem; word-break: keep-all;">연락처만 남기면 먼저 연락드려요</h2>
-        <p style="color: var(--color-text-muted); font-size: 1rem; line-height: 1.6; margin-bottom: 1.5rem; word-break: keep-all;">지원 대학과 휴대폰 번호나 이메일만 적어 주세요. 남긴다고 결제가 되지는 않아요.</p>
-        <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 16px; overflow: hidden; box-shadow: 0 4px 14px rgba(15,23,42,0.06);">
-            <iframe id="apply-form-frame" class="apply-form-frame" src="https://docs.google.com/forms/d/e/1FAIpQLSft28wdr9jv6tLcLz66SculZpBOHjdmdcVTphSN2KIm3YHpJA/viewform?embedded=true" width="100%" height="920" frameborder="0" loading="lazy" title="면접 워크북 신청 폼" style="display: block; border: 0;"></iframe>
+        <span style="display:inline-block; background: rgba(37,99,235,0.08); color: var(--color-accent); border: 1px solid rgba(37,99,235,0.2); font-size: 0.8rem; font-weight: 800; padding: 4px 12px; border-radius: 20px; margin-bottom: 1rem;">사전예약 접수 중</span>
+        <h2 style="font-size: clamp(1.5rem, 4vw, 2.2rem); font-weight: 900; color: var(--color-primary); letter-spacing: -1px; margin-bottom: 0.8rem; word-break: keep-all;">2027 정시 상담 사전예약</h2>
+        <p style="color: var(--color-text-muted); font-size: 1rem; line-height: 1.6; margin-bottom: 1.5rem; word-break: keep-all;">수능 성적이 나오기 전에 먼저 자리를 잡아 두세요. 연락처와 희망 계열만 남겨 주시면, 성적 발표 뒤 남겨 주신 순서대로 먼저 연락드려요. 남긴다고 결제가 되지는 않아요.</p>
+        <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 16px; overflow: hidden; box-shadow: 0 4px 14px rgba(15,23,42,0.06); text-align: left;">
+            <iframe id="apply-form-frame" class="apply-form-frame" src="https://docs.google.com/forms/d/e/1FAIpQLScRx_W1sweAzXcqaj2lrx0jcbXEOVGQfl2l7k-JYGWzt5jtTw/viewform?embedded=true" width="100%" height="900" frameborder="0" loading="lazy" title="정시 상담 사전예약 폼" style="display: block; border: 0;"></iframe>
         </div>
         <p style="color: var(--color-text-muted); font-size: 0.85rem; margin-top: 1rem; word-break: keep-all;">바로 묻고 싶으면 <a href="https://open.kakao.com/o/s3o4ypNi" target="_blank" rel="noopener" style="color: var(--color-accent); font-weight: 700;">카카오톡 오픈채팅</a>으로 문의해 주세요.</p>
     </div>
@@ -411,7 +413,8 @@
 
 
 
-    <section id="report-sample" class="section process-section" style="padding-top: 3rem; padding-bottom: 4rem; background-color: var(--color-bg-main);">
+    <!-- 261213: 워크북(면접) 숨김 -->
+    <section id="report-sample" hidden class="section process-section" style="padding-top: 3rem; padding-bottom: 4rem; background-color: var(--color-bg-main);">
         <style>
             .ai-connector-card { position: relative; }
             .ai-arc-svg {
@@ -609,7 +612,7 @@
         <div class="container section-header reveal">
             <h2 style="font-size: 2.2rem; color: var(--color-primary);">고객 후기</h2>
             <p class="subtitle">과장 없이, 실제로 서비스를 경험한 분들의 이야기입니다.</p>
-            <div class="review-tabs" role="tablist">
+            <div class="review-tabs" role="tablist" hidden><!-- 261213: 워크북 후기 탭 숨김 -->
                 <button type="button" class="review-tab active" data-review="consult" role="tab" aria-selected="true">2027 원서 상담 후기</button>
                 <button type="button" class="review-tab" data-review="workbook" role="tab" aria-selected="false">2027 면접 대비 워크북 후기</button>
             </div>
@@ -629,7 +632,7 @@
         .review-tabs { display: inline-flex; gap: 4px; margin-top: 1.5rem; padding: 4px; background: #eef2f7; border-radius: 999px; flex-wrap: wrap; justify-content: center; }
         .review-tab { border: 0; background: transparent; padding: 0.6rem 1.2rem; border-radius: 999px; font-size: 0.9rem; font-weight: 700; color: #64748b; cursor: pointer; font-family: inherit; }
         .review-tab.active { background: #fff; color: var(--color-primary); box-shadow: 0 2px 8px rgba(15,23,42,0.08); }
-        .review-panel[hidden] { display: none !important; }
+        .review-panel[hidden], .review-tabs[hidden] { display: none !important; }
         .review-marquee-container {
             position: relative;
             width: 100vw;
@@ -895,14 +898,15 @@
 
     
     <div style="text-align: center;"><div class="pricing-tabs reveal" style="display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; margin: 0 auto 3rem; padding: 6px 8px; background: #f8fafc; border-radius: 999px; box-shadow: inset 0 2px 8px rgba(0,0,0,0.04), 0 1px 2px rgba(0,0,0,0.02); border: 1px solid #e2e8f0; position: relative;">
-        <button type="button" class="pricing-tab" onclick="switchPricing('interview')" style="padding: 0.9rem 2.2rem; border-radius: 999px; border: none; font-weight: 800; font-size: 1.15rem; background: linear-gradient(135deg, #2563eb, #1d4ed8); color: white; cursor: pointer; transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1); box-shadow: 0 8px 20px rgba(37,99,235,0.35); text-shadow: 0 1px 2px rgba(0,0,0,0.1); position: relative; z-index: 1;">고3 면접</button>
-        <button type="button" class="pricing-tab" onclick="switchPricing('susi')" style="padding: 0.9rem 2.2rem; border-radius: 999px; border: none; font-weight: 700; font-size: 1.15rem; background: transparent; color: #64748b; cursor: pointer; transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1); position: relative; z-index: 1;" onmouseover="if(this.style.background==='transparent' || this.style.background==='') this.style.background='rgba(226,232,240,0.6)';" onmouseout="if(this.style.background==='rgba(226, 232, 240, 0.6)' || this.style.background==='rgba(226,232,240,0.6)') this.style.background='transparent';">고1/2 수시</button>
-        <button type="button" class="pricing-tab" onclick="switchPricing('high3')" style="padding: 0.9rem 2.2rem; border-radius: 999px; border: none; font-weight: 700; font-size: 1.15rem; background: transparent; color: #64748b; cursor: pointer; transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1); position: relative; z-index: 1;" onmouseover="if(this.style.background==='transparent' || this.style.background==='') this.style.background='rgba(226,232,240,0.6)';" onmouseout="if(this.style.background==='rgba(226, 232, 240, 0.6)' || this.style.background==='rgba(226,232,240,0.6)') this.style.background='transparent';">고3 수시</button>
-        <button type="button" class="pricing-tab" onclick="switchPricing('jeongsi')" style="padding: 0.9rem 2.2rem; border-radius: 999px; border: none; font-weight: 700; font-size: 1.15rem; background: transparent; color: #64748b; cursor: pointer; transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1); position: relative; z-index: 1;" onmouseover="if(this.style.background==='transparent' || this.style.background==='') this.style.background='rgba(226,232,240,0.6)';" onmouseout="if(this.style.background==='rgba(226, 232, 240, 0.6)' || this.style.background==='rgba(226,232,240,0.6)') this.style.background='transparent';">정시(수능)</button>
+        <button type="button" class="pricing-tab" data-plan="jeongsi" onclick="switchPricing('jeongsi')" style="padding: 0.9rem 2.2rem; border-radius: 999px; border: none; font-weight: 700; font-size: 1.15rem; background: transparent; color: #64748b; cursor: pointer; transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1); position: relative; z-index: 1;" onmouseover="if(this.style.background==='transparent' || this.style.background==='') this.style.background='rgba(226,232,240,0.6)';" onmouseout="if(this.style.background==='rgba(226, 232, 240, 0.6)' || this.style.background==='rgba(226,232,240,0.6)') this.style.background='transparent';">정시(수능)</button>
+        <button type="button" class="pricing-tab" data-plan="susi" onclick="switchPricing('susi')" style="padding: 0.9rem 2.2rem; border-radius: 999px; border: none; font-weight: 700; font-size: 1.15rem; background: transparent; color: #64748b; cursor: pointer; transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1); position: relative; z-index: 1;" onmouseover="if(this.style.background==='transparent' || this.style.background==='') this.style.background='rgba(226,232,240,0.6)';" onmouseout="if(this.style.background==='rgba(226, 232, 240, 0.6)' || this.style.background==='rgba(226,232,240,0.6)') this.style.background='transparent';">고1/2 수시</button>
+        <button type="button" class="pricing-tab" data-plan="high3" onclick="switchPricing('high3')" style="padding: 0.9rem 2.2rem; border-radius: 999px; border: none; font-weight: 700; font-size: 1.15rem; background: transparent; color: #64748b; cursor: pointer; transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1); position: relative; z-index: 1;" onmouseover="if(this.style.background==='transparent' || this.style.background==='') this.style.background='rgba(226,232,240,0.6)';" onmouseout="if(this.style.background==='rgba(226, 232, 240, 0.6)' || this.style.background==='rgba(226,232,240,0.6)') this.style.background='transparent';">고3 수시</button>
+        <button type="button" class="pricing-tab" data-plan="interview" hidden onclick="switchPricing('interview')" style="padding: 0.9rem 2.2rem; border-radius: 999px; border: none; font-weight: 800; font-size: 1.15rem; background: linear-gradient(135deg, #2563eb, #1d4ed8); color: white; cursor: pointer; transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1); box-shadow: 0 8px 20px rgba(37,99,235,0.35); text-shadow: 0 1px 2px rgba(0,0,0,0.1); position: relative; z-index: 1;">고3 면접</button>
     </div>
     </div>
     
-    <div id="pricing-interview">
+    <!-- 261213: 워크북 요금 카드 숨김 -->
+    <div id="pricing-interview" style="display: none;">
         <div id="workbook" class="container reveal delay-1 wb-grid">
             <style>
             .wb-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 350px)); justify-content: center; gap: 1.8rem; max-width: 1100px; margin: 0 auto 2rem; align-items: stretch; }
@@ -1160,14 +1164,12 @@
         </div>
     </div>
 
-    <div id="pricing-jeongsi" style="display: none;">
+    <div id="pricing-jeongsi">
         <div style="padding: 3rem 2rem; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 24px; max-width: 900px; margin: 0 auto 2rem; text-align: center;">
             <span style="display:inline-block; background: rgba(37,99,235,0.08); color: var(--color-accent); border: 1px solid rgba(37,99,235,0.2); font-size: 0.8rem; font-weight: 800; padding: 4px 12px; border-radius: 20px; margin-bottom: 1rem;">사전예약 접수 중</span>
             <div style="font-size: 1.6rem; font-weight: 900; color: var(--color-primary); margin-bottom: 0.6rem; word-break: keep-all;">2027 정시 상담 사전예약</div>
             <p style="color: #475569; font-size: 1rem; line-height: 1.7; margin: 0 auto 1.6rem; max-width: 620px; word-break: keep-all;">수능 성적이 나오기 전에 먼저 자리를 잡아 두세요. 연락처와 희망 계열만 남겨 주시면, 성적 발표 뒤 남겨 주신 순서대로 먼저 연락드려요. 남긴다고 결제가 되지는 않아요.</p>
-            <div style="background: #ffffff; border-radius: 12px; overflow: hidden; border: 1px solid #e2e8f0; text-align: left;">
-                <iframe id="jeongsi-form-frame" src="https://docs.google.com/forms/d/e/1FAIpQLScRx_W1sweAzXcqaj2lrx0jcbXEOVGQfl2l7k-JYGWzt5jtTw/viewform?embedded=true" width="100%" height="900" frameborder="0" loading="lazy" title="정시 상담 사전예약 폼" style="display: block; border: 0;"></iframe>
-            </div>
+            <a href="#apply-form" class="js-form-link" style="display: inline-block; background: var(--color-accent); color: #fff; padding: 0.9rem 2.2rem; border-radius: 999px; font-weight: 800; font-size: 1.05rem; text-decoration: none; box-shadow: 0 8px 20px rgba(37,99,235,0.25);">사전예약 폼 작성하기</a>
             <p style="color: var(--color-text-muted); font-size: 0.85rem; margin-top: 1rem; word-break: keep-all;">바로 묻고 싶으면 <a href="https://open.kakao.com/o/s3o4ypNi" target="_blank" rel="noopener" style="color: var(--color-accent); font-weight: 700;">카카오톡 오픈채팅</a>으로 문의해 주세요.</p>
         </div>
         <div style="display:none;">
@@ -1217,55 +1219,27 @@
 
     <script>
     function switchPricing(type) {
-        const tabs = document.querySelectorAll('.pricing-tab');
-        if(tabs.length < 4) return;
-        
-        const btnInterview = tabs[0];
-        const btnSusi = tabs[1];
-        const btnHigh3 = tabs[2];
-        const btnJeongsi = tabs[3];
-        
-        const contentInterview = document.getElementById('pricing-interview');
-        const contentSusi = document.getElementById('pricing-susi');
-        const contentHigh3 = document.getElementById('pricing-high3');
-        const contentJeongsi = document.getElementById('pricing-jeongsi');
-        
-        const activeStyle = {
+        var plans = ['interview', 'susi', 'high3', 'jeongsi'];
+        var activeStyle = {
             background: 'linear-gradient(135deg, #2563eb, #1d4ed8)',
             color: 'white',
             fontWeight: '800',
             boxShadow: '0 8px 20px rgba(37,99,235,0.35)',
             textShadow: '0 1px 2px rgba(0,0,0,0.1)'
         };
-        const inactiveStyle = {
+        var inactiveStyle = {
             background: 'transparent',
             color: '#64748b',
             fontWeight: '700',
             boxShadow: 'none',
             textShadow: 'none'
         };
-
-        // Reset all
-        [btnInterview, btnSusi, btnHigh3, btnJeongsi].forEach(btn => {
-            if(btn) Object.assign(btn.style, inactiveStyle);
+        plans.forEach(function (p) {
+            var btn = document.querySelector('.pricing-tab[data-plan="' + p + '"]');
+            var el = document.getElementById('pricing-' + p);
+            if (btn) Object.assign(btn.style, p === type ? activeStyle : inactiveStyle);
+            if (el) el.style.display = p === type ? 'block' : 'none';
         });
-        [contentInterview, contentSusi, contentHigh3, contentJeongsi].forEach(el => {
-            if(el) el.style.display = 'none';
-        });
-
-        if (type === 'interview') {
-            Object.assign(btnInterview.style, activeStyle);
-            if(contentInterview) contentInterview.style.display = 'block';
-        } else if (type === 'susi') {
-            Object.assign(btnSusi.style, activeStyle);
-            if(contentSusi) contentSusi.style.display = 'block';
-        } else if (type === 'high3') {
-            Object.assign(btnHigh3.style, activeStyle);
-            if(contentHigh3) contentHigh3.style.display = 'block';
-        } else if (type === 'jeongsi') {
-            Object.assign(btnJeongsi.style, activeStyle);
-            if(contentJeongsi) contentJeongsi.style.display = 'block';
-        }
     }
     </script>
 
@@ -1513,7 +1487,7 @@
 <script>
     document.addEventListener("DOMContentLoaded", function() {
         if (typeof switchPricing === 'function') {
-            switchPricing('interview');
+            switchPricing('jeongsi');
         }
     });
 </script>

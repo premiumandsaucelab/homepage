@@ -2,6 +2,10 @@
 <html lang="ko">
 <head>
     <meta charset="UTF-8">
+    <!-- 261213: 워크북 숨김. 이 주소로 오면 메인의 정시 사전예약 폼으로 보낸다(광고 utm 등 쿼리는 유지). 되살리려면 아래 세 줄을 지운다. -->
+    <script>location.replace('index.html' + location.search + '#apply-form');</script>
+    <meta http-equiv="refresh" content="0; url=index.html#apply-form">
+    <meta name="robots" content="noindex">
     <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://connect.facebook.net https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; img-src 'self' data: https: https://www.facebook.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; font-src 'self' data: https://cdn.jsdelivr.net; connect-src 'self' https://www.facebook.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; frame-src 'self' https://docs.google.com; object-src 'none'; base-uri 'self';">
     <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
